@@ -25,6 +25,15 @@
 
 ## 🛠️ Tech Stack
 
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=java&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-00000F?style=for-the-badge&logo=mysql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-0078D4?style=for-the-badge&logo=visual%20studio%20code&logoColor=white)
 ### Programming Languages
 
 * Java
@@ -95,6 +104,8 @@ Status: Ongoing
 
 ✅ LeetCode Problems Solved: 143+
 
+[![LeetCode Stats](https://leetcard.jacoblin.cool/rahiniachudhan?theme=dark&font=Karma)](https://leetcode.com/u/rahiniachudhan/)
+
 Current Focus:
 
 * Arrays
@@ -118,9 +129,12 @@ Current Focus:
 
 ## 📈 GitHub Activity
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RahiniAchudhan\&show_icons=true)
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RahiniAchudhan\&layout=compact)
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RahiniAchudhan&show_icons=true)]
+
+[![GitHub Streak](https://streak-stats.demolab.com/?user=RahiniAchudhan&theme=dark)]
+
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RahiniAchudhan&layout=compact)]
 
 ---
 
@@ -128,6 +142,7 @@ Current Focus:
 
 * LinkedIn: https://www.linkedin.com/in/rahini-achuthan/
 * GitHub: https://github.com/RahiniAchudhan
+* LeetCode: https://leetcode.com/u/Rahini_Achuthan/
 
 ---
 
