@@ -4,78 +4,131 @@
 
 💻 Aspiring Software Engineer & Full Stack Developer
 
-🚀 Passionate about building scalable web applications and solving real-world problems through software.
+🚀 Passionate about building software, solving problems, and continuously improving my development skills.
 
-🌱 Currently Learning:
+📍 Tamil Nadu, India
+
+🌐 Open to Remote Internships and Software Engineering Opportunities
+
+---
+
+## 🌱 Currently Learning
 
 * Java
 * Data Structures & Algorithms
 * Spring Boot
 * React
+* SQL
 * Full Stack Development
 
-🔨 Currently Building:
-
-* Student Task Manager (Java + Spring Boot + React)
-* Portfolio Projects for Software Engineering Roles
-
-🎯 Career Goals:
-
-* Remote Software Engineering Internships
-* Full Stack Development Roles
-* Product-Based Company Placements
+---
 
 ## 🛠️ Tech Stack
 
-**Languages**
+### Programming Languages
 
 * Java
 * SQL
 * JavaScript
 
-**Frontend**
+### Frontend
 
 * HTML
 * CSS
 * React
 
-**Backend**
+### Backend
 
 * Spring Boot
 * REST APIs
 
-**Database**
+### Database
 
 * MySQL
 
-**Tools**
+### Tools & Platforms
 
 * Git
 * GitHub
 * VS Code
 * IntelliJ IDEA
 
-## 📊 Coding Journey
+---
 
-✅ LeetCode Problems Solved: 143+
+## 🚀 Featured Projects
 
-📚 Focus Areas:
+### 📝 Student Task Manager
+
+A Full Stack Task Management Application built using Java, Spring Boot, React, and MySQL.
+
+Features:
+
+* Create Tasks
+* Update Tasks
+* Delete Tasks
+* Task Priority Management
+* REST API Integration
+
+Status: In Progress
+
+---
+
+### 💻 Java DSA Repository
+
+Collection of Data Structures and Algorithms solutions implemented in Java.
+
+Topics:
 
 * Arrays
 * Strings
 * HashMaps
-* Two Pointers
+* Linked Lists
+* Stacks & Queues
+* Trees
+* Recursion
+
+Status: Ongoing
+
+---
+
+## 📊 Coding Journey
+
+✅ LeetCode Problems Solved: 143+
+
+Current Focus:
+
+* Arrays
+* Strings
+* HashMaps
 * Sliding Window
-* Basic Dynamic Programming
+* Two Pointers
+* Dynamic Programming Basics
 
-## 🚀 Current Goals for 2026
+---
 
-* Build 3 industry-level Full Stack Projects
-* Strengthen DSA and Problem Solving
+## 🎯 2026 Goals
+
 * Secure a Remote Software Engineering Internship
+* Build 3 Industry-Level Full Stack Projects
+* Reach 250+ LeetCode Problems
+* Strengthen Java and Spring Boot Skills
 * Become Placement Ready for Product-Based Companies
+
+---
+
+## 📈 GitHub Activity
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RahiniAchudhan\&show_icons=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RahiniAchudhan\&layout=compact)
+
+---
 
 ## 📫 Connect With Me
 
 * LinkedIn: https://www.linkedin.com/in/rahini-achuthan/
-* GitHub: https://github.com/RahiniAchudhan/
+* GitHub: https://github.com/RahiniAchudhan
+
+---
+
+⭐ Always learning, building, and improving one step at a time.
