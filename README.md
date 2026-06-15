@@ -79,7 +79,9 @@ Status: Ongoing
 
 ✅ LeetCode Problems Solved: 143+
 
-[![LeetCode Stats](https://leetcard.jacoblin.cool/rahiniachudhan?theme=dark&font=Karma)](https://leetcode.com/u/rahiniachudhan/)
+## 📊 LeetCode Stats
+
+[![LeetCode Stats](https://leetcard.jacoblin.cool/Rahini_Achuthan?theme=dark&font=Karma)](https://leetcode.com/u/Rahini_Achuthan/)
 
 Current Focus:
 
@@ -104,12 +106,11 @@ Current Focus:
 
 ## 📈 GitHub Activity
 
-
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RahiniAchudhan&show_icons=true)]
+[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=RahiniAchudhan&show_icons=true&theme=dark)]
 
 [![GitHub Streak](https://streak-stats.demolab.com/?user=RahiniAchudhan&theme=dark)]
 
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RahiniAchudhan&layout=compact)]
+[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=RahiniAchudhan&layout=compact&theme=dark)]
 
 ---
 
