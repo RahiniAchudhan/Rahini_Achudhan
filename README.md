@@ -1,6 +1,6 @@
 # Hi, I'm Rahini Achudhan 👋
 
-🎓 Third-Year B.E. Artificial Intelligence & Data Science Student
+🎓 Final-Year B.E. Artificial Intelligence & Data Science Student
 
 💻 Aspiring Software Engineer & Full Stack Developer
 
